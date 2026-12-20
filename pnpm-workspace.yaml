@@ -13,3 +13,5 @@ permissions:
     skills: true
   devframe:
     skills: true
+  tsdown:
+    skills: true
