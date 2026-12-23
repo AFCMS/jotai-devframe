@@ -70,12 +70,12 @@
     "lint": "oxlint"
   },
   "dependencies": {
-    "devframe": "^1.5.0"
+    "devframe": "^1.6.0"
   },
   "devDependencies": {
     "@arethetypeswrong/core": "^0.18.5",
     "@e18e/eslint-plugin": "^0.8.1",
-    "@oxc-node/core": "^1.0.4",
+    "@oxc-node/core": "^1.1.0",
     "@testing-library/react": "^16.3.3",
     "@types/node": "^26.6.12",
     "@types/react": "^19.3.4",
@@ -85,17 +85,17 @@
     "@vitest/coverage-v8": "^5.1.2",
     "bumpp": "^12.3.0",
     "esbuild": "^0.28.2",
-    "jotai": "3.1.0",
+    "jotai": "3.1.1",
     "jsdom": "^31.3.0",
-    "oxfmt": "^0.83.0",
-    "oxlint": "^1.98.0",
+    "oxfmt": "^0.84.0",
+    "oxlint": "^1.99.0",
     "oxlint-tsgolint": "^7.1.2000",
     "publint": "^0.3.25",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "tsdown": "^0.23.11",
     "typescript": "7.1.2",
-    "vite": "^8.4.4",
+    "vite": "^8.4.5",
     "vitest": "^5.1.2"
   },
   "peerDependencies": {
