@@ -75,7 +75,7 @@
   "devDependencies": {
     "@arethetypeswrong/core": "^0.18.5",
     "@e18e/eslint-plugin": "^0.8.1",
-    "@oxc-node/core": "^1.1.0",
+    "@oxc-node/core": "^1.2.1",
     "@testing-library/react": "^16.3.3",
     "@types/node": "^26.6.12",
     "@types/react": "^19.3.4",
@@ -93,9 +93,9 @@
     "publint": "^0.3.25",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "tsdown": "^0.23.11",
+    "tsdown": "^0.23.12",
     "typescript": "7.1.2",
-    "vite": "^8.4.5",
+    "vite": "^8.4.6",
     "vitest": "^5.1.2"
   },
   "peerDependencies": {
